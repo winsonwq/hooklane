@@ -1,0 +1,22 @@
+{
+  "name": "hooklane",
+  "version": "0.1.0",
+  "description": "Composable hook pipelines for coding agents",
+  "type": "module",
+  "bin": {
+    "hooklane": "./bin/hooklane.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./result": "./src/result.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "example:codex": "node ./scripts/run-example.mjs codex",
+    "example:claude": "node ./scripts/run-example.mjs claude-code"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
