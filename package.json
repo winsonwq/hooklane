@@ -25,7 +25,7 @@
     "src"
   ],
   "bin": {
-    "hooklane": "./bin/hooklane.mjs"
+    "hooklane": "bin/hooklane.mjs"
   },
   "exports": {
     ".": "./src/index.mjs",
