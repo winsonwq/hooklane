@@ -29,6 +29,18 @@ It intentionally does not install or edit host configuration yet.
 
 The runtime has no production dependencies.
 
+## Installation
+
+```bash
+npm install --global hooklane
+```
+
+For library usage inside a project:
+
+```bash
+npm install hooklane
+```
+
 ## Entry DSL
 
 ```js

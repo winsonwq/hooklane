@@ -2,7 +2,28 @@
   "name": "hooklane",
   "version": "0.1.0",
   "description": "Composable hook pipelines for coding agents",
+  "keywords": [
+    "hooks",
+    "coding-agent",
+    "claude-code",
+    "codex",
+    "workflow",
+    "orchestration"
+  ],
+  "homepage": "https://github.com/winsonwq/hooklane#readme",
+  "bugs": {
+    "url": "https://github.com/winsonwq/hooklane/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/winsonwq/hooklane.git"
+  },
   "type": "module",
+  "sideEffects": false,
+  "files": [
+    "bin",
+    "src"
+  ],
   "bin": {
     "hooklane": "./bin/hooklane.mjs"
   },
@@ -12,11 +33,15 @@
   },
   "scripts": {
     "test": "node --test",
+    "prepublishOnly": "npm test",
     "example:codex": "node ./scripts/run-example.mjs codex",
     "example:claude": "node ./scripts/run-example.mjs claude-code"
   },
   "engines": {
     "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "license": "MIT"
 }
